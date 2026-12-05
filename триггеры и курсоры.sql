@@ -29,7 +29,7 @@ END //
 DELIMITER ;
 
 
-\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+--\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 
 -- Таблица для копирования каталога одежды
 CREATE TABLE clothing_design_archive (
@@ -45,7 +45,7 @@ CREATE TABLE suppliers_archive (
     inn VARCHAR(255)
 );
 
-\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+--\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 DELIMITER //
 
 CREATE PROCEDURE backup_clothing_catalog()
